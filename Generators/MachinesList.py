@@ -23,6 +23,18 @@ machines = [
 		"LogicImports": CRAFTING_LOGIC_IMPORTS,
 		"Description": ["KineticInput", "PowerInput"],
 	}
+	,{
+		"Name": "Extension",
+		"Category": "Production",
+		"StartTier": 2,
+		"EndTier": 2,
+		"BlockLogic": "ExtensionBlockLogic",
+		"ExactName": True,
+		"NoActorRenderable": True,
+		"NoRecipes": True,
+		"NoDescriptionText": True,
+		"CoverParts": [{"Cover": "ExtensionCasing", "Offset": [0, 0, -0.5], "Scale": 3.48}],
+	}
 	#,{
 	#	"Name": "RollerMachine",
 	#	
@@ -611,6 +623,7 @@ machines = [
 		"Description": ["KineticInput", "PowerInput"],
 	},{
 		"Name": "IndustrialChemReactor",
+		"MaxModules": 4,
 		"Category": "Refining",
 		"Energy": {"consumption": 100, "consumption_item": "Electricity"},
 		"Positions": [[0,0,0],[-1,0,0],[0,1,0],[-1,1,0],[0,0,1],[-1,0,1],[0,1,1],[-1,1,1]],
@@ -746,6 +759,7 @@ machines = [
 		"LogicImports": ["Working"],
 	},{
 		"Name": "Assembler",
+		"MaxModules": 2,
 		"Category": "Production",
 		"Actor": "/Script/Evospace.AssemblerActor",
 		"Energy": {"consumption": 160, "consumption_item": "Electricity"},
@@ -1252,6 +1266,7 @@ machines = [
 		"LogicImports": ["Working"],
 	},{
 		"Name": "IndustrialSmelter",
+		"MaxModules": 4,
 		"Category": "Refining",
 		"Energy": {"consumption": 1000, "consumption_item": "Heat"},
 		"StartTier": 4,

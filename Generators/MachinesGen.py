@@ -46,6 +46,8 @@ FOUNDATION_PIPE = {
 }
 
 FOUNDATION_LOGICS = ("AutoCrafter", "SelectCrafter", "SingleRecipeCrafter", "DumpCrafterBlockLogic")
+EXTENDABLE_LOGICS = ("AutoCrafter", "SelectCrafter", "SingleRecipeCrafter", "AssemblerBlockLogic", "ResearchLaboratoryBlockLogic")
+CRAFTER_MAX_EXTENSIONS = 4
 FOUNDATION_MACHINES = {
 	"Assembler": FOUNDATION,
 	"DrillingRig": FOUNDATION_HEAVY,
@@ -352,6 +354,14 @@ for machine in machines:
 		if "Positions" in machine:
 			block["Positions"] = machine["Positions"]
 
+		if "MaxExtensions" in machine:
+			block["MaxExtensions"] = machine["MaxExtensions"]
+		elif block["BlockLogic"] in EXTENDABLE_LOGICS:
+			block["MaxExtensions"] = CRAFTER_MAX_EXTENSIONS
+
+		if "MaxModules" in machine:
+			block["MaxModules"] = machine["MaxModules"]
+
 		if "LogicExports" in machine:
 			block["ExportOptions"] = machine["LogicExports"]
 		if "LogicImports" in machine:
@@ -619,6 +629,19 @@ for machine in machines:
 				]),
 				"Output": one_item(block_name),
 				"Ticks" : 40
+			})
+
+		if machine["Name"] == "Extension":
+			append_recipe({
+				"Name": block_name,
+				"Input": {
+					"Items": [
+						{"Name": plate(), "Count": 4},
+						parts_count(2)
+					]
+				},
+				"Output": one_item(block_name),
+				"Ticks" : 20
 			})
 
 		if machine["Name"] == "Lamp":

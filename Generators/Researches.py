@@ -1081,6 +1081,33 @@ append_levels({
 })
 append_levels({
 	"Class": research_recipe,
+	"Name": "ProductivityModule",
+	"Label": ["ProductivityModule", "parts"],
+	"RequiredResearch": ["Assembler"],
+	"Levels": [3,3],
+	"Unlocks": [[assembler_r_dict, "ProductivityModule"]],
+	"CostMul": 1.5,
+})
+append_levels({
+	"Class": research_recipe,
+	"Name": "ProductivityModule2",
+	"Label": ["ProductivityModule2", "parts"],
+	"RequiredResearch": ["ProductivityModule", "Processor2"],
+	"Levels": [4,4],
+	"Unlocks": [[assembler_r_dict, "ProductivityModule2"]],
+	"CostMul": 1.5,
+})
+append_levels({
+	"Class": research_recipe,
+	"Name": "ProductivityModule3",
+	"Label": ["ProductivityModule3", "parts"],
+	"RequiredResearch": ["ProductivityModule2", "QuantumCircuit"],
+	"Levels": [5,5],
+	"Unlocks": [[assembler_r_dict, "ProductivityModule3"]],
+	"CostMul": 1.5,
+})
+append_levels({
+	"Class": research_recipe,
 	"Name": "DecisionResonator",
 	"Label": ["DecisionResonator", "parts"],
 	"RequiredResearch": ["QuantumCircuit"],
@@ -1884,6 +1911,14 @@ append_levels({
 	"Label": ["Spotlight", "misc"],
 	"RequiredResearch": ["Lamp", "Circuit"],
 	"Unlocks": [["Hand" + r_dict, "Spotlight"]],
+	"Levels": [2,2],
+})
+append_levels({
+	"Class": research_recipe,
+	"Name": "Extension",
+	"Label": ["Extension", "machines"],
+	"RequiredResearch": ["SteelMacerator"],
+	"Unlocks": [["Hand" + r_dict, "Extension"]],
 	"Levels": [2,2],
 })
 append_levels({

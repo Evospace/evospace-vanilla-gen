@@ -289,7 +289,26 @@ for material in materials:
 
 		if "Materials" in material:
 			item["Materials"] = material["Materials"]
-		
+
+		if "Module" in material:
+			item["Block"] = material["Name"]
+			item["ItemLogic"] = "BuildingSingleBlockItemLogic"
+			objects_array.append({
+				"Class": "StaticBlock",
+				"Name": material["Name"],
+				"Item": material["Name"],
+				"BlockLogic": "ExtensionBlockLogic",
+				"ReplaceTag": "ProductivityModule",
+				"Minable": {"Result": material["Name"]},
+				"Tier": material["Tier"],
+				"Level": 0,
+				"NoActorRenderable": True,
+				"CoverParts": [{"Cover": material["Name"] + "Casing", "Offset": [0, 0, -0.5]}],
+				"ExtensionProductivity": material["Module"]["Productivity"],
+				"ExtensionSpeed": material["Module"]["Speed"],
+				"ExtensionEnergy": material["Module"]["Energy"],
+			})
+
 		if "Burnable" in material:
 			recipes_furnace.append({
 				"Name": material["Name"],

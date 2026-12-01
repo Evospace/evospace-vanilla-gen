@@ -322,6 +322,30 @@ covers.append({
     "Materials": ["/Game/Art/Material/MetalAtlas"]
 })
 
+covers.append({
+    "Name": "ProductivityModuleCasing",
+    "Mesh": "/Game/Models/ProductivityModule/SM_ProductivityModuleBlock1",
+    "Materials": ["/Game/Materials/BlackSteel", "/Game/Materials/DarkGreenPlastic", "/Game/Materials/Gold", "/Game/Materials/GlowAmber", "/Game/Materials/GraySteel"]
+})
+
+covers.append({
+    "Name": "ProductivityModule2Casing",
+    "Mesh": "/Game/Models/ProductivityModule/SM_ProductivityModuleBlock2",
+    "Materials": ["/Game/Materials/BlackSteel", "/Game/Materials/DarkGreenPlastic", "/Game/Materials/Gold", "/Game/Materials/GlowAmber", "/Game/Materials/GraySteel"]
+})
+
+covers.append({
+    "Name": "ProductivityModule3Casing",
+    "Mesh": "/Game/Models/ProductivityModule/SM_ProductivityModuleBlock3",
+    "Materials": ["/Game/Materials/BlackSteel", "/Game/Materials/DarkGreenPlastic", "/Game/Materials/Gold", "/Game/Materials/GlowAmber", "/Game/Materials/GraySteel"]
+})
+
+covers.append({
+    "Name": "ExtensionCasing",
+    "Mesh": "/Game/Models/casing",
+    "Materials": ["/Game/Materials/SteelCasing"]
+})
+
 for mat in paint_metals[1:]:
     covers.append({
         "Name": mat + "KineticAccumulatorFrame",

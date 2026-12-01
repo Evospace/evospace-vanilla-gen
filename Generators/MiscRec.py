@@ -582,6 +582,44 @@ recipes_assembler.append({
 	"Tier": 4,
 })
 
+recipes_assembler.append({
+	"Name":"ProductivityModule",
+	"Input": items([
+		["Circuit", 5],
+		["AdvancedCircuit", 5],
+	]),
+	"Output": one_item("ProductivityModule"),
+	"Ticks" : 300,
+	"AllowProductivity": False,
+	"Tier": 2,
+})
+
+recipes_assembler.append({
+	"Name":"ProductivityModule2",
+	"Input": items([
+		["ProductivityModule", 4],
+		["AdvancedCircuit", 5],
+		["Processor", 5],
+	]),
+	"Output": one_item("ProductivityModule2"),
+	"Ticks" : 600,
+	"AllowProductivity": False,
+	"Tier": 3,
+})
+
+recipes_assembler.append({
+	"Name":"ProductivityModule3",
+	"Input": items([
+		["ProductivityModule2", 4],
+		["QuantumCircuit", 1],
+		["Processor", 5],
+	]),
+	"Output": one_item("ProductivityModule3"),
+	"Ticks" : 1200,
+	"AllowProductivity": False,
+	"Tier": 4,
+})
+
 recipes_hand.append({
 	"Name":"QuantumProcessor",
 	"Input": items([

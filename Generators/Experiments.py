@@ -101,6 +101,7 @@ experiments = [
 			["Mixer", "OreWasher"],
 			["FuelBriquette", "Mixer"],
 			["SteelConstructor", "SteelAutomaticHammer"],
+			["Extension", "SteelMacerator"],
 			["BasicFrame", "SteelConstructor"],
 			["SteelItemRack", "SteelConstructor"],
 			["SteelChest", "SteelItemRack"],
@@ -211,6 +212,7 @@ experiments = [
 			["SatelliteAntenna", "Processor"],
 			["Capacitor", "Assembler"],
 			["Capacitor2", "Capacitor"],
+			["ProductivityModule", "Assembler"],
 		],
 		"Versions": [
 			["Transistor", 3, ["Diode", "DistributedComputing"]],
@@ -313,6 +315,8 @@ experiments = [
 			["DecisionResonator2", "DecisionResonator"],
 			["QuantumProcessor", "DecisionResonator"],
 			["QuantumProcessor2", "QuantumProcessor"],
+			["ProductivityModule2", "Processor2"],
+			["ProductivityModule3", "QuantumCircuit"],
 		],
 		"Versions": [
 			["SiliconWafer", 4, ["Diode", "DistributedComputing", "BatteryBox", "SmallSolarPanel", "SolarPanel"]],
