@@ -10,7 +10,7 @@ sys.path.insert(0, generators_path)
 from Common import get_generated_files, flush_generated_files
 from ValidateTiers import validate_generated
 from ItemTiers import complete_item_tiers
-from RecipeProductivity import mark_allow_productivity
+from RecipeProductivity import mark_allow_productivity, module_machines_off_productivity
 
 print(our_path)
 
@@ -60,6 +60,11 @@ print(f"ItemTiers: {derived_count} derived, {len(untiered)} without tier")
 
 productive_count, recipe_total = mark_allow_productivity(get_generated_files())
 print(f"RecipeProductivity: {productive_count} of {recipe_total} recipes allow productivity")
+module_problems = module_machines_off_productivity(get_generated_files())
+for problem in module_problems:
+	print("RecipeProductivity error: " + problem)
+if module_problems:
+	sys.exit(1)
 
 dictionary_count, recipe_count, clamped_count, warnings = validate_generated(
 	get_generated_files(),

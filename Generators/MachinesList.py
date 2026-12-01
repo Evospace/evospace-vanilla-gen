@@ -13,6 +13,7 @@ CRAFTING_LOGIC_IMPORTS = ["Working"]
 machines = [
 	{
 		"Name": "Macerator",
+		"MaxModules": 1,
 		"Category": "Refining",
 		"Actor": "/Script/Evospace.MaceratorActor",
 		"Energy": {"consumption": 20, "consumption_item": "Kinetic"},
@@ -56,6 +57,7 @@ machines = [
 		"Description": ["ElectricInput", "PowerInput"],
 	},{
 		"Name": "Separator",
+		"MaxModules": 1,
 		"Category": "Refining",
 		"Energy": {"consumption": 80, "consumption_item": "Kinetic"},
 		"StartTier": 2,
@@ -72,6 +74,7 @@ machines = [
 		"BlockLogic": "BedBlockLogic",
 	},{
 		"Name": "AutomaticHammer",
+		"MaxModules": 1,
 		"Category": "Production",
 		"Actor": "/Script/Evospace.AutomaticHammerActor",
 		"Energy": {"consumption": 30, "consumption_item": "Kinetic"},
@@ -262,6 +265,7 @@ machines = [
 		"LogicImports": ["Working"],
 	},{
 		"Name": "OreWasher",
+		"MaxModules": 2,
 		"Category": "Refining",
 		"Energy": {"consumption": 20, "consumption_item": "Kinetic"},
 		"Positions": [[0,0,0],[0,1,0],[-1,0,0],[-1,1,0],[-2,0,0],[-2,1,0],[0,0,1],[0,1,1],[-1,0,1],[-1,1,1],[-2,0,1],[-2,1,1]],
@@ -367,6 +371,7 @@ machines = [
         ]
 	},{
 		"Name": "PyrolysisUnit",
+		"MaxModules": 1,
 		"Category": "Refining",
 		"Actor": "/Script/Evospace.PyrolysisUnitActor",
 		"Energy": {"consumption": 50, "consumption_item": "Heat"},
@@ -590,6 +595,7 @@ machines = [
 		"Description": [],
 	},{
 		"Name": "ArcSmelter",
+		"MaxModules": 2,
 		"Category": "Refining",
 		"Energy": {"consumption": 400, "consumption_item": "Electricity"},
 		"Positions": [[0,0,0],[-1,0,0],[0,1,0],[-1,1,0],[0,0,1],[-1,0,1],[0,1,1],[-1,1,1],[0,0,2],[-1,0,2],[0,1,2],[-1,1,2]],
@@ -601,6 +607,7 @@ machines = [
 		"Description": ["ElectricInput", "PowerInput"],
 	},{
 		"Name": "ChemicalBath",
+		"MaxModules": 2,
 		"Category": "Refining",
 		"Energy": {"consumption": 100, "consumption_item": "Kinetic"},
 		"Positions": [[0,0,0],[-1,0,0],[0,1,0],[-1,1,0],[0,0,1],[-1,0,1],[0,1,1],[-1,1,1]],
@@ -612,6 +619,7 @@ machines = [
 		"Description": ["KineticInput", "PowerInput"],
 	},{
 		"Name": "Sifter",
+		"MaxModules": 2,
 		"Category": "Refining",
 		"Energy": {"consumption": 400, "consumption_item": "Kinetic"},
 		"Positions": [[0,0,0],[-1,0,0],[0,1,0],[-1,1,0],[0,0,1],[-1,0,1],[0,1,1],[-1,1,1]],
@@ -623,7 +631,7 @@ machines = [
 		"Description": ["KineticInput", "PowerInput"],
 	},{
 		"Name": "IndustrialChemReactor",
-		"MaxModules": 4,
+		"MaxModules": 1,
 		"Category": "Refining",
 		"Energy": {"consumption": 100, "consumption_item": "Electricity"},
 		"Positions": [[0,0,0],[-1,0,0],[0,1,0],[-1,1,0],[0,0,1],[-1,0,1],[0,1,1],[-1,1,1]],
@@ -759,7 +767,7 @@ machines = [
 		"LogicImports": ["Working"],
 	},{
 		"Name": "Assembler",
-		"MaxModules": 2,
+		"MaxModules": 3,
 		"Category": "Production",
 		"Actor": "/Script/Evospace.AssemblerActor",
 		"Energy": {"consumption": 160, "consumption_item": "Electricity"},
@@ -780,6 +788,7 @@ machines = [
 		"Description": ["ElectricInput", "PowerInput"],
 	},{
 		"Name": "Constructor",
+		"MaxModules": 2,
 		"Category": "Production",
 		"Actor": "/Script/Evospace.ConstructorActor",
 		"Energy": {"consumption": 40, "consumption_item": "Electricity"},
@@ -905,6 +914,7 @@ machines = [
 		"Description": ["KineticInput", "HeatInput", "FluidInput", "ItemInput", "KineticInput"],
 	},{
 		"Name": "Electrolyzer",
+		"MaxModules": 1,
 		"Category": "Refining",
 		"Energy": {"consumption": 80, "consumption_item": "Electricity"},
 		"StartTier": 2,
@@ -915,6 +925,7 @@ machines = [
 		"Description": ["ElectricInput"],
 	},{
 		"Name": "Mixer",
+		"MaxModules": 1,
 		"Category": "Refining",
 		"Energy": {"consumption": 15, "consumption_item": "Kinetic"},
 		"StartTier": 2,
@@ -1266,7 +1277,7 @@ machines = [
 		"LogicImports": ["Working"],
 	},{
 		"Name": "IndustrialSmelter",
-		"MaxModules": 4,
+		"MaxModules": 2,
 		"Category": "Refining",
 		"Energy": {"consumption": 1000, "consumption_item": "Heat"},
 		"StartTier": 4,
