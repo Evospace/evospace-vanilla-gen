@@ -47,7 +47,8 @@ FOUNDATION_PIPE = {
 
 FOUNDATION_LOGICS = ("AutoCrafter", "SelectCrafter", "SingleRecipeCrafter", "DumpCrafterBlockLogic")
 EXTENDABLE_LOGICS = ("AutoCrafter", "SelectCrafter", "SingleRecipeCrafter", "AssemblerBlockLogic", "ResearchLaboratoryBlockLogic")
-CRAFTER_MAX_EXTENSIONS = 4
+CRAFTER_MAX_EXTENSIONS = 1
+MODULE_CRAFTER_MAX_EXTENSIONS = 4
 FOUNDATION_MACHINES = {
 	"Assembler": FOUNDATION,
 	"DrillingRig": FOUNDATION_HEAVY,
@@ -357,7 +358,7 @@ for machine in machines:
 		if "MaxExtensions" in machine:
 			block["MaxExtensions"] = machine["MaxExtensions"]
 		elif block["BlockLogic"] in EXTENDABLE_LOGICS:
-			block["MaxExtensions"] = CRAFTER_MAX_EXTENSIONS
+			block["MaxExtensions"] = MODULE_CRAFTER_MAX_EXTENSIONS if "MaxModules" in machine else CRAFTER_MAX_EXTENSIONS
 
 		if "MaxModules" in machine:
 			block["MaxModules"] = machine["MaxModules"]
