@@ -323,7 +323,7 @@ experiments = [
 		],
 		"Exits": [["QuantumProcessor", "QuantumBrain"]],
 		"Runs": 50,
-		"Pack": [["Processor", 1], ["AdvancedCircuit", 2]],
+		"Pack": [["Capacitor", 8], ["AdvancedCircuit", 2]],
 	},
 	{
 		"Name": "StainlessSteel",
