@@ -1339,6 +1339,7 @@ machines = [
 		"StartTier": 2,
 		"EndTier": 2,
         "BlockLogic": "LogicInterfaceBlockLogic",
+		"Selector": "Blocks/LogicInterface/BP_LogicInterfaceSelector.BP_LogicInterfaceSelector_C",
 		"Description": []
 	},{
 		"Name": "LogicSensor",
