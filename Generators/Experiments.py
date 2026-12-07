@@ -428,7 +428,7 @@ experiments = [
 		],
 		"Exits": [["TitaniumProduction", "TitaniumPortal"], ["FastSifting", "Nuclear"]],
 		"Runs": 15,
-		"Pack": [["ModularFrame", 1], ["AdvancedCoil", 4], ["SiliconMonocrystal", 3]],
+		"Pack": [["ModularFrame", 2], ["AdvancedCoil", 4], ["SiliconMonocrystal", 1]],
 	},
 	{
 		"Name": "Nuclear",
