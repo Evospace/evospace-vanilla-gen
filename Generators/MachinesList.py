@@ -34,7 +34,7 @@ machines = [
 		"NoActorRenderable": True,
 		"NoRecipes": True,
 		"NoDescriptionText": True,
-		"CoverParts": [{"Cover": "ExtensionCasing", "Offset": [0, 0, -0.5], "Scale": 3.48}],
+		"CoverParts": [{"Cover": "ExtensionCasing", "Offset": [0, 0, -0.5]}],
 	}
 	#,{
 	#	"Name": "RollerMachine",

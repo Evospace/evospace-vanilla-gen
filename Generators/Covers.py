@@ -342,8 +342,8 @@ covers.append({
 
 covers.append({
     "Name": "ExtensionCasing",
-    "Mesh": "/Game/Models/casing",
-    "Materials": ["/Game/Materials/SteelCasing"]
+    "Mesh": "/Game/Models/ProductivityModule/SM_ExtensionBlock",
+    "Materials": ["/Game/Materials/BlackSteel", "/Game/Materials/DarkGreenPlastic", "/Game/Materials/Gold", "/Game/Materials/GlowAmber", "/Game/Materials/GraySteel"]
 })
 
 for mat in paint_metals[1:]:
