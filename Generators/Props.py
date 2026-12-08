@@ -3,6 +3,9 @@ import zlib
 from Common import *
 from OresGen import ore_types
 
+BIG_PROP_WPO_DISTANCE = 8000
+SMALL_PROP_WPO_DISTANCE = 4000
+
 variation_helper = [
 	"", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22"
 ]
@@ -1599,7 +1602,9 @@ for prop in props:
 			"AdditiveElevation": prop.get("AdditiveElevation", 0),
 			"Item": prop.get("ItemFrom", prop["Name"]),
 			"Minable": minable,
-			"IsBig": prop["IsBig"]
+			"IsBig": prop["IsBig"],
+			"WorldPositionOffsetDisableDistance": prop.get(
+				"WorldPositionOffsetDisableDistance", BIG_PROP_WPO_DISTANCE if prop["IsBig"] else SMALL_PROP_WPO_DISTANCE),
 		}
 		if "DamageEffect" in prop:
 			temp_prop["DamageEffect"] = prop["DamageEffect"]
