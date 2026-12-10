@@ -2,7 +2,7 @@ from Common import *
 from Materials import *
 from MachinesList import machines
 
-tier_cost_mul = {1: 0.88, 2: 0.44, 3: 0.32, 4: 1.32, 5: 0.35, 6: 0.52, 7: 0.21, 8: 0.63}
+tier_cost_mul = {1: 0.88, 2: 0.44, 3: 0.32, 4: 0.156, 5: 0.066, 6: 0.566, 7: 0.254, 8: 0.63}
 
 experiment_ticks = 600
 

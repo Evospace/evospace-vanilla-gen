@@ -487,9 +487,9 @@ recipes_assembler.append({
 	"Name":"Processor2",
 	"Input": items([
 		["CircuitBoard"],
-		["AdvancedCircuit", 2],
+		["AdvancedCircuit", 3],
 		["SiliconWafer", 1],
-		["Capacitor", 2],
+		["Capacitor", 3],
 	]),
 	"Output": one_item("Processor", 2),
 	"Ticks" : 200,
@@ -500,10 +500,10 @@ recipes_assembler.append({
 recipes_assembler.append({
 	"Name":"Processor3",
 	"Input": items([
-		["CircuitBoard"],
-		["AdvancedCircuit"],
+		["CircuitBoard", 2],
+		["AdvancedCircuit", 4],
 		["DopedSiliconWafer", 1],
-		["Capacitor", 3],
+		["Capacitor", 6],
 	]),
 	"Output": one_item("Processor", 4),
 	"Ticks" : 200,
