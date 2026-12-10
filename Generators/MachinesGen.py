@@ -1633,6 +1633,19 @@ for machine in machines:
 				"Ticks" : 60
 			})
 
+		if machine["Name"] == "DroneStation":
+			append_recipe({
+				"Name": tier_material[tier] + machine["Name"],
+				"Input": items([
+					[plate(), 8],
+					frame_pair(2),
+					[engine(), 4],
+					[circuit(), 4]
+				]),
+				"Output": one_item(tier_material[tier] + machine["Name"]),
+				"Ticks" : 60
+			})
+
 		# Validation moved to ValidateTiers
 
 objects_array.extend(machine_items)

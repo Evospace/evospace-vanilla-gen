@@ -241,6 +241,7 @@ experiments = [
 			["Boat", "AluminiumElectricEngine"],
 			["OffroadVehicle", "Boat"],
 			["Jetpack", "Boat"],
+			["DroneStation", "AluminiumElectricEngine"],
 			["Sifter", "AluminiumSeparator"],
 			["ReinforcedConcrete", "AluminiumProduction"],
 			["ReinforcedConcreteTiles", "ReinforcedConcrete"],

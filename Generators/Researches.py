@@ -578,6 +578,15 @@ append_levels({
 })
 append_levels({
 	"Class": research_recipe,
+	"Name": "DroneStation",
+	"Label": ["DroneStation", "machines"],
+	"RequiredResearch": ["ConstructionTool", "ElectricEngine1"],
+	"Levels": [3,3],
+	"Unlocks": [["Hand" + r_dict, "%Material%DroneStation"]],
+	"CostMul": 3,
+})
+append_levels({
+	"Class": research_recipe,
 	"Name": "Loader",
 	"Label": ["Loader", "machines"],
 	"RequiredResearch": ["Automatization"],
