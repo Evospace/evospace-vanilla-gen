@@ -620,7 +620,7 @@ objects_array.append({
 objects_array.append({
 	"Class": "StaticItem",
 	"Name": "SatelliteAntenna",
-	"Image": "T_LogicInterface",
+	"Image": "T_SatelliteAntenna",
 	"StackSize": 1,
 	"Label": ["SatelliteAntenna", "parts"],
 	"ItemLogic": "BuildingSingleBlockItemLogic",

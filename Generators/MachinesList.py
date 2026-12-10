@@ -467,7 +467,6 @@ machines = [
 		"ExactName": True,
 		"StartTier": 1,
 		"EndTier": 1,
-		"Image": "CopperPump",
 		"Actor": "Blocks/Pump/BP_Pump.BP_Pump_C",
 		"Selector": "Blocks/Arrow/BP_Arrow.BP_Arrow_C",
 		"Description": ["FluidOutput"],
