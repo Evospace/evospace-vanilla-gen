@@ -2,7 +2,7 @@ from Common import *
 from Materials import *
 from MachinesList import machines
 
-tier_cost_mul = {1: 0.88, 2: 0.44, 3: 0.32, 4: 0.156, 5: 0.066, 6: 0.566, 7: 0.254, 8: 0.63}
+tier_cost_mul = {1: 0.88, 2: 0.44, 3: 0.32, 4: 0.156, 5: 0.066, 6: 0.52, 7: 0.254, 8: 0.63}
 
 experiment_ticks = 600
 
@@ -324,7 +324,7 @@ experiments = [
 		],
 		"Exits": [["QuantumProcessor", "QuantumBrain"]],
 		"Runs": 50,
-		"Pack": [["Capacitor", 8], ["AdvancedCircuit", 2]],
+		"Pack": [["Capacitor", 6], ["Processor", 1]],
 	},
 	{
 		"Name": "StainlessSteel",
@@ -504,7 +504,7 @@ experiments = [
 		],
 		"Exits": [["PlatinumReflector", "CompositePortal"]],
 		"Runs": 30,
-		"Pack": [["PowerCoil", 4], ["ReinforcedFrame", 2], ["PlatinumWire", 2]],
+		"Pack": [["PowerCoil", 3], ["ReinforcedFrame", 6], ["PlatinumWire", 2]],
 	},
 	{
 		"Name": "Fusion",

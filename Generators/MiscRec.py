@@ -369,7 +369,7 @@ recipes_hand.append({
         ["Log", 1]
     ]),
     "Output": one_item("Capacitor"),
-    "Ticks": 80,
+    "Ticks": 160,
     "Tier": 1,
 })
 
@@ -387,7 +387,7 @@ recipes_assembler.append({
         ["MicaFlakes", 1]
     ]),
     "Output": one_item("Capacitor", 4),
-    "Ticks": 60,
+    "Ticks": 120,
     "Tier": 2,
     "Animation": capacitor_animation("Mica"),
 })
@@ -399,7 +399,7 @@ recipes_assembler.append({
         ["MicaFlakes", 1]
     ]),
     "Output": one_item("Capacitor", 5),
-    "Ticks": 60,
+    "Ticks": 120,
     "Tier": 2,
     "Animation": capacitor_animation("Mica"),
 })
@@ -423,7 +423,7 @@ recipes_assembler.append({
 		["CarbonFiberSheet", 2],
     ]),
     "Output": one_item("Capacitor", 16),
-    "Ticks": 60,
+    "Ticks": 90,
     "Tier": 5,
     "Animation": capacitor_animation("Carbon"),
 })
@@ -501,7 +501,7 @@ recipes_assembler.append({
 	"Name":"Processor3",
 	"Input": items([
 		["CircuitBoard", 2],
-		["AdvancedCircuit", 4],
+		["AdvancedCircuit", 5],
 		["DopedSiliconWafer", 1],
 		["Capacitor", 6],
 	]),
@@ -638,7 +638,7 @@ recipes_assembler.append({
 		["QuantumCircuit", 2],
 		["DecisionResonator", 1],
 		["Capacitor", 6],
-		["Transistor", 6]
+		["Transistor", 24]
 	]),
 	"Output": one_item("QuantumProcessor"),
 	"Ticks" : 200,
@@ -2420,9 +2420,9 @@ objects_array.append({ "Class": r_dict,
 		"Output": no_items(),
 		"Ticks": 1,
 	} for stage, bill in enumerate([
-		[["SteelPlate", 80], ["BasicFrame", 6], ["BuildingMaterial", 200]],
+		[["SteelPlate", 30], ["BasicFrame", 6], ["BuildingMaterial", 200]],
 		[["AluminiumPlate", 160], ["ReinforcedFrame", 4]],
-		[["CopperWire", 400], ["Capacitor", 150], ["Processor", 15]],
+		[["BasicCoil", 25], ["Capacitor", 150], ["Processor", 15]],
 		[["AluminiumElectricEngine", 6], ["AluminiumParts", 60]],
 	])],
 })
@@ -2476,10 +2476,10 @@ objects_array.append({ "Class": r_dict,
 		[["BasicFrame", 90]],
 		[["Capacitor", 300], ["Processor", 100], ["AluminiumPlate", 180]],
 		[["AdvancedCoil", 200], ["BasicCoil", 600], ["QuantumCore", 200], ["PolyethyleneSheet", 400]],
-		[["PowerCoil", 40], ["TitaniumBatteryBox", 12], ["QuantumCircuit", 16] , ["ModularFrame", 40]],
-		[["PlatinumReflector", 40], ["CompositePlate", 230], ["QuantumBrain", 36], ["ModularFrame", 100]],
+		[["PowerCoil", 130], ["TitaniumBatteryBox", 12], ["QuantumCircuit", 16], ["ModularFrame", 120]],
+		[["PlatinumReflector", 40], ["CompositePlate", 230], ["QuantumBrain", 24], ["ModularFrame", 250], ["PowerCoil", 60]],
 		[["NeutroniumPlate", 70], ["AntimatterTrap", 2], ["ModularFrame", 200], ["PowerCoil", 100]],
-		[["ReinforcedFrame", 1550], ["AluminiumPlate", 3000], ["TitaniumPlate", 600], ["NeutroniumPlate", 75]],
+		[["ReinforcedFrame", 300], ["AluminiumPlate", 1000], ["PowerCoil", 40], ["NeutroniumPlate", 60]],
 	])],
 })
 
