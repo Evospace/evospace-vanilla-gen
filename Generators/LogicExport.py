@@ -80,6 +80,14 @@ logic_exports = [
         "Tooltip": ["InactivityTooltip", "logic_export"]
     },
     {
+        "Name": "NoFuel",
+        "UseSignal": True,
+        "Signal": "N",
+        "Enabled": False,
+        "Label": ["NoFuel", "logic_export"],
+        "Tooltip": ["NoFuelTooltip", "logic_export"]
+    },
+    {
         "Name": "SignalStop",
         "UseSignal": True,
         "Signal": "R",

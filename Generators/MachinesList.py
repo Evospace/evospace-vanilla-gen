@@ -572,7 +572,7 @@ machines = [
 		"EndTier": 1,
 		"BlockLogic": "RailStationBlockLogic",
 		"LogicImports": ["Working"],
-		"LogicExports": ["Storage", "TimePassed", "Fuel", "CargoFull", "CargoEmpty", "Inactivity"],
+		"LogicExports": ["Storage", "TimePassed", "Fuel", "CargoFull", "CargoEmpty", "Inactivity", "NoFuel"],
 		"Description": [],
 	},{
 		"Name": "RailSignal",
