@@ -135,7 +135,7 @@ machines = [
 		"StartTier": 2,
 		"EndTier": 2,
 		"BlockLogic": "KineticConductorBlockLogic",
-		"Image": "Gearbox",
+		"Image": "Shaft",
 		"RotationLocks": [1,1,1],
 		"LogicExports": ["Storage", "Capacity", "Fill"],
 		"NoDescriptionText": True,
