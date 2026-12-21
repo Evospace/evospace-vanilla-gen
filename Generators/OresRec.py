@@ -162,7 +162,7 @@ for family in ore_families():
 			[product, 1],
 			[product, 1, True],
 		]),
-		"Ticks" : 240,
+		"Ticks" : 120,
 		"Tier": family["Tier"],
 		"Productivity": 25,
 	})
@@ -178,7 +178,7 @@ for family in ore_families():
 			"Name": family["Key"] + "DustSmelting",
 			"Input": one_item(family["DustInput"]),
 			"Output": one_item(product),
-			"Ticks" : 240,
+			"Ticks" : 120,
 			"Tier": family["Tier"],
 		})
 
