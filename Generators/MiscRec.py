@@ -1668,13 +1668,6 @@ for material in materials:
 		}
 		recipes_indu.append(recipe)
 
-recipes_sep.append({
-	"Name":"SiliconOxide",
-	"Input": one_item("SandSurface", 2),
-	"Output": one_item("SiliconOxide"),
-	"Ticks" : 10*20
-})
-
 recipes_mixer.append({
 	"Name": "Organics",
 	"Input": items([
