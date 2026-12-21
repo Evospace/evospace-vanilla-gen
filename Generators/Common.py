@@ -47,8 +47,26 @@ def flush_generated_files():
 			except OSError as exc:
 				if exc.errno != errno.EEXIST:
 					raise
-		with open(full_path, "w") as data_file:
-			data_file.write(json.dumps(data, indent=4, sort_keys=True))
+		text = json.dumps(data, indent=4, sort_keys=True)
+		if os.path.isfile(full_path):
+			with open(full_path) as data_file:
+				if data_file.read() == text:
+					continue
+		with open(full_path + ".tmp", "w") as data_file:
+			data_file.write(text)
+		os.replace(full_path + ".tmp", full_path)
+	remove_stale_files()
+
+def remove_stale_files():
+	root = os.path.join(our_path, "..", "Content", "Mods", "Vanilla")
+	kept = {os.path.normpath(filename) for filename in generated_files}
+	for dirpath, dirnames, filenames in os.walk(os.path.join(root, "Generated"), topdown=False):
+		for name in filenames:
+			full_path = os.path.join(dirpath, name)
+			if os.path.normpath(os.path.relpath(full_path, root)) not in kept:
+				os.remove(full_path)
+		if not os.listdir(dirpath):
+			os.rmdir(dirpath)
 
 def CamelToSpaces(name):
 	return re.sub(r"([a-z])([A-Z])", r"\g<1> \g<2>", name)
