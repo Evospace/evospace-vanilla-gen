@@ -654,16 +654,6 @@ props.append({
 
 ruin_hits = 2 * [x for x in props if x["Name"] == "Rock"][0]["HitsToBreak"]
 
-ruin_designs = {
-	"AncientGate": "AncientGate",
-	"AncientAltar": "AncientAltar",
-	"AncientStele": "AncientStele",
-	"AncientPillar": "AncientPillar",
-	"AncientPillarBroken": "AncientPillar",
-	"AncientPillarStump": "AncientPillar",
-	"AncientPillarFallen": "AncientPillar",
-}
-
 for name, count, plates in [
 	("AncientPillar", 12, 3), ("AncientPillarBroken", 8, 0), ("AncientPillarStump", 4, 0), ("AncientPillarFallen", 8, 0),
 	("AncientLintel", 8, 1), ("AncientGate", 20, 4), ("AncientStairs", 4, 0), ("AncientWall", 12, 0),
@@ -687,8 +677,6 @@ for name, count, plates in [
 	}
 	if plates:
 		ruin["Salvage"] = {"Name": "CopperPlate", "Count": plates}
-	if name in ruin_designs:
-		ruin["Design"] = ruin_designs[name]
 	props.append(ruin)
 
 ancient_overgrowth = [
