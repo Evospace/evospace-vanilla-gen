@@ -246,6 +246,7 @@ for machine in machines:
 			item["DescriptionParts"].append(["item_rack", "common", 2048*(level+1)])
 
 		if machine["Name"] == "DroneStation":
+			item["DescriptionParts"].append(["construction_drones", "common", 4 * (level + 1)])
 			item["DescriptionParts"].append(["drone_zone", "common", 2 * 48 + 2])
 
 		if machine["Name"] == "DeepStorage":

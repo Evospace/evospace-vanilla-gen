@@ -581,8 +581,19 @@ append_levels({
 	"Name": "DroneStation",
 	"Label": ["DroneStation", "machines"],
 	"RequiredResearch": ["ConstructionTool", "ElectricEngine1"],
-	"Levels": [3,3],
+	"Levels": [3,4],
 	"Unlocks": [["Hand" + r_dict, "%Material%DroneStation"]],
+	"CostMul": 3,
+})
+append_levels({
+	"Class": "StaticResearchModifier",
+	"Name": "DroneSpeed",
+	"Label": ["DroneSpeed", "modifiers"],
+	"Image": "T_DroneStation",
+	"RequiredResearch": ["DroneStation"],
+	"Levels": [3,3],
+	"Modifier": "DroneSpeed",
+	"BonusValue": 100,
 	"CostMul": 3,
 })
 append_levels({

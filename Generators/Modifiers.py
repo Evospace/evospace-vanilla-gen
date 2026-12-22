@@ -4,6 +4,13 @@ objects_array = []
 
 objects_array.append({
     "Class": "StaticModifier",
+    "Name": "DroneSpeed",
+    "Image": "T_DroneStation",
+    "Label": ["DroneSpeed", "modifiers"]
+})
+
+objects_array.append({
+    "Class": "StaticModifier",
     "Name": "DrillingRigProductivity",
     "Image": "T_DrillingRigProductivity",
     "Label": ["DrillingRigProductivity", "modifiers"]
