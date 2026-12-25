@@ -1640,7 +1640,7 @@ for machine in machines:
 				"Input": items([
 					[plate(), 8],
 					frame_pair(2),
-					[engine(), 4],
+					["Drone", 4 * (level + 1)],
 					[circuit(), 4]
 				]),
 				"Output": one_item(tier_material[tier] + machine["Name"]),

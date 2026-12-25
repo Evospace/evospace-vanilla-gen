@@ -168,6 +168,13 @@ tools = [
 		"ItemLogic": "/Game/Equipped/CrawlerItemBP.CrawlerItemBP_C",
 		"Image": "T_Crawler",
 		"Category": "Vehicles",
+	},{
+		"Name": "Drone",
+		"Label": "Drone",
+		"ItemLogic": "DroneItemLogic",
+		"Image": "T_Drone",
+		"Category": "Vehicles",
+		"StackSize": 8,
 	}
 	#{
 	#	"Name": "BuildTool",

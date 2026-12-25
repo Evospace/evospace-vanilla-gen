@@ -583,6 +583,7 @@ append_levels({
 	"RequiredResearch": ["ConstructionTool", "ElectricEngine1"],
 	"Levels": [3,4],
 	"Unlocks": [["Hand" + r_dict, "%Material%DroneStation"]],
+	"UnlockFirst": [["Hand" + r_dict, "Drone"]],
 	"CostMul": 3,
 })
 append_levels({

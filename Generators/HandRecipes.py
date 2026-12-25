@@ -564,6 +564,35 @@ recipes_hand.append({
 	"Ticks" : 400
 })
 
+recipes_hand.append({
+	"Name": "Drone",
+	"Input":{
+		"Items":[
+			{
+				"Name": "AluminiumPlate",
+				"Count": 2
+			},
+			{
+				"Name": "AluminiumElectricEngine",
+				"Count": 1
+			},
+			{
+				"Name": "Circuit",
+				"Count": 1
+			}
+		]
+	},
+	"Output":{
+		"Items":[
+			{
+				"Name": "Drone",
+				"Count": 1
+			}
+		]
+	},
+	"Ticks" : 100
+})
+
 for r in recipes_hand:
 	r["Locked"] = True
 

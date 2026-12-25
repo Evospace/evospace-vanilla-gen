@@ -599,7 +599,7 @@ for tool in tools:
 		"Name": item_name,
 		"Image": tool["Image"] if "Image" in tool else "T_" + item_name,
 		"ItemLogic": tool["ItemLogic"],
-		"StackSize": 1,
+		"StackSize": tool.get("StackSize", 1),
 		"Label": [tool["Name"], "parts"],
 		"Category": tool["Category"] if "Category" in tool else "Tools",
 	}
